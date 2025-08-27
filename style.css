@@ -111,7 +111,71 @@ body.light .light-gray {
   color: black;
 }
 
+
+
+
 body.light .orange {
   background: #ff9500;
   color: white;
 }
+/* Your existing CSS here ... */
+
+/* ========================= */
+/* 📱 Mobile Responsiveness */
+/* ========================= */
+@media (max-width: 480px) {
+  .wrapper {
+    flex-direction: column; /* Stack toggle and calculator */
+    gap: 10px;
+  }
+
+  .calculator {
+    width: 100%;
+    max-width: 320px; /* prevent stretching too much */
+  }
+
+  .display {
+    height: 70px;
+    font-size: 2rem; /* smaller font for small screens */
+    padding: 8px;
+  }
+
+  .buttons {
+    gap: 8px; /* reduce spacing between buttons */
+  }
+
+  button {
+    height: 60px;
+    font-size: 1.2rem; /* slightly smaller text */
+  }
+
+  .zero {
+    border-radius: 30px; /* adjust to match new button height */
+  }
+
+  .toggle-btn {
+    font-size: 1.2rem;
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .calculator {
+    width: 95%; /* fill screen on extra small devices */
+  }
+
+  .display {
+    font-size: 1.8rem;
+  }
+
+  button {
+    height: 55px;
+    font-size: 1rem;
+  }
+
+  .zero {
+    border-radius: 28px;
+  }
+}
+
+
